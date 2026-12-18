@@ -12,7 +12,7 @@
 	<artifactId>AD07_TareaEvaluativa_MongoDB</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>AD07_TareaEvaluativa_MongoDB</name>
-	<description>API REST de ciclistas y equipos</description>
+	<description>API REST para consultar hoteles de Euskadi mediante Spring Boot y MongoDB</description>
 	<url/>
 	<licenses>
 		<license/>
